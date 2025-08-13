@@ -1,0 +1,67 @@
+{
+  "name": "typescript-mastery-dark-punk",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "setup": "node scripts/setup.js",
+    "type-check": "tsc --noEmit",
+    "export": "next export",
+    "analyze": "cross-env ANALYZE=true next build",
+    "clean": "rm -rf .next out node_modules/.cache"
+  },
+  "dependencies": {
+    "@monaco-editor/react": "^4.6.0",
+    "framer-motion": "^10.16.16",
+    "lucide-react": "^0.294.0",
+    "monaco-editor": "^0.45.0",
+    "next": "^14.2.31",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.4",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "autoprefixer": "^10.4.16",
+    "cross-env": "^7.0.3",
+    "eslint": "^8.56.0",
+    "eslint-config-next": "14.0.4",
+    "next-pwa": "^5.6.0",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.3.6",
+    "typescript": "^5.3.3"
+  },
+  "keywords": [
+    "typescript",
+    "learning",
+    "nextjs",
+    "pwa",
+    "dark",
+    "punk",
+    "education",
+    "interactive",
+    "coding"
+  ],
+  "author": {
+    "name": "TypeScript Mastery Team",
+    "email": "hello@typescriptmastery.com"
+  },
+  "license": "MIT",
+  "description": "Aprenda TypeScript com estilo dark punk futurista - PWA interativa com gamificação",
+  "homepage": "https://typescript-mastery-dark-punk.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/typescript-mastery-dark-punk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/typescript-mastery-dark-punk/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}
