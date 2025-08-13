@@ -299,7 +299,7 @@ export default function Home() {
         <div className="container mx-auto px-4 py-6">
           <div className="text-center space-y-2">
             <p className="text-gray-400 text-sm">
-              © 2024 TypeScript Mastery Dark Punk • Feito com ❤️ e muito código
+              © 2024 TypeScript Mastery | Desenvolvido por Vinicius da silva pontual
             </p>
             <div className="flex items-center justify-center gap-4 text-xs text-gray-500">
               <span>Next.js 14</span>
